@@ -1,0 +1,8 @@
+# Welcome to the **pngenc**
+
+Sometimes you need to save png files and sometimes it has to be fast.
+In this case you should check out _pngenc_. Focusing on speed over compression it can output png files in full-hd resolution @30Hz on a i7!
+
+_pngenc_ is written in C (single threaded) and has Java bindings available.
+It supports uncompressed and "huffman only" compressed modes. It is well suited for natural images.
+For synthetic images the compression ratio may not be optimal (but still a lot better than uncompressed).
