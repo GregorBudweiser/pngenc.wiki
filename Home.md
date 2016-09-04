@@ -1,4 +1,4 @@
-# Welcome to the **pngenc**
+# Welcome to the **pngenc** Wiki
 
 Sometimes you need to save png files and sometimes it has to be fast.
 In this case you should check out _pngenc_. Focusing on speed over compression it can output png files in full-hd resolution @30Hz on a i7!
