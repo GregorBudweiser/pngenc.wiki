@@ -12,9 +12,9 @@ Moreover _pngenc_ is easy to use!
 ### Typical Runtimes
 
 24bit FullHD @ i7 860 (save to /dev/null):
- * Uncompressed: 11ms
- * Compressed: 28ms
+* Uncompressed: 11ms
+* Compressed: 28ms
  
 24bit FullHD @ i7 4770 (save to /dev/null):
- * Uncompressed: 8ms
+* Uncompressed: 8ms
 * Compressed: 19ms
