@@ -18,4 +18,4 @@ Moreover _pngenc_ is easy to use!
 * Uncompressed: ~30ms
 * Compressed: **~25ms**
 
-As you can see, pngenc's "huffman-only" mode is so fast, that it's faster to the compression and then write less data than simply writing uncompressed images to disk.
+As you can see, pngenc's "huffman-only" mode is so fast, that it's faster to do the compression and then write less data than not doing any compression.
