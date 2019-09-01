@@ -6,6 +6,8 @@ In that case you should check out _pngenc_. Focusing on speed over compression i
 _pngenc_ is written in C (multi-threaded with OpenMP) and supports both uncompressed and "huffman only" compressed modes. It is well suited for natural images.
 For synthetic images the compression ratio may not be optimal (but still a lot better than uncompressed).
 
+The source can be compiled with MSVC, GCC and Clang. No dependencies other than the c standard library.
+
 Moreover _pngenc_ is easy to use!
 
 ### Typical Runtimes
@@ -17,3 +19,8 @@ Moreover _pngenc_ is easy to use!
 24bit FullHD @ i7 860 (save to SSD, ~500MB/s):
 * Uncompressed: ~7ms
 * Compressed: ~11ms
+
+Compare this to libjpeg-turbo:
+24bit FullHD @ i7 860 (save to SSD, ~500MB/s):
+* Quality 100%: ~22ms
+* Quality 75%: ~12ms
